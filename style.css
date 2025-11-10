@@ -1,0 +1,298 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+
+section.page1{
+    display: flex;
+    justify-content: flex-end;
+    align-items: start;
+    column-gap: 60px;
+       
+
+}
+
+.introduction{
+
+    font-size: 15px;
+}
+
+h2{
+    text-wrap: wrap;
+    width: 25px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    letter-spacing: 2px;
+    font-size: 30px;
+    
+
+
+}
+
+
+img{
+    width: 500px;
+    height: 80vh;
+
+}
+
+.right{
+    
+    height: 200px;
+    width: 400px;
+    padding-top: 20px;
+
+
+
+}
+
+.introduction{
+    display: flex;
+    flex-direction: column;
+    row-gap : 15px;
+
+}
+
+
+.moreInfo{
+    display: flex;
+    flex-direction: row;
+    column-gap : 25px;
+    margin-top: 40px;
+    
+
+}
+
+
+button{
+    padding: 7px;
+    font-size: 12px;
+    border-width: 1.5px;
+
+}
+
+
+button.read{
+    background-color: black;
+     color: white;
+
+
+}
+
+
+button.consult{
+    background-color: white;
+    color:black
+    
+
+}
+
+button.read:hover{ 
+    background-color: white;
+    
+
+}
+
+button.read:hover{ 
+    color: black;
+    
+
+}
+
+button.consult:hover{
+    background-color: black;
+
+}
+
+button.consult:hover{
+    color: white ;
+
+
+}
+
+
+section.page2{
+    
+    background-image: url(./lightblue.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 105vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-top: 35px;
+    
+    
+
+
+
+}
+
+
+p{ font-size: 13px;
+    word-spacing: 3px;
+    
+
+}
+
+
+p.border{
+    border-bottom: solid black; 
+    border-width: 1.5px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    font-size: 12px;
+
+
+
+}
+
+p.uppercase{
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 15px;
+    
+    
+    
+
+
+
+}
+
+.line{
+    width: 30px;
+    height: 2px;
+    background-color: black;
+    
+
+}
+    
+
+
+
+
+
+
+
+p.uppercase1{
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 30px;
+    width: 200px; 
+ 
+    
+    
+    
+    
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    row-gap: 30px;
+
+
+
+}
+
+
+
+
+.container1{
+    border: solid 5px;
+    text-align: center;
+    padding: 20px;
+    width: 220px;
+    height: 55vh;    
+    
+
+
+
+}
+
+
+.container2{
+    border: solid 5px;
+    text-align: center;
+    padding: 20px;
+    width: 220px;
+    height: 55vh;  
+    margin-top: 132px;
+
+
+
+}
+
+
+.container3{
+    border: solid 5px;
+    text-align: center;
+    padding: 20px;
+    width: 220px;
+    height: 55vh; 
+    margin-top: 132px
+
+}
+
+.mainContainer{
+    display: flex;
+    justify-content: center ;
+    column-gap: 20px;
+    margin-left: 45px;
+    
+
+
+}
+
+
+
+
+button{
+    background-color: black;
+    color: white;
+    padding-left: 15px;
+    padding-right: 15px;
+   
+}
+
+button.b1{
+    margin-top: 102px;
+    
+
+}
+
+button.b2{
+    margin-top: 87px;
+
+}
+
+button.b3{
+    margin-top: 53px;
+
+}
+
+
+button.services{
+    margin-top: 60px;
+    align-self: center;
+    display: flex;
+    justify-self: center;
+    padding-left: 25px;
+    padding-right: 25px;
+
+
+}
+
+.services:hover{
+    background-color: white;
+    color: black;
+
+
+
+
+}
